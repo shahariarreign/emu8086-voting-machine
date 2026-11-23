@@ -1,0 +1,21 @@
+Expected output (illustrative - replace with your own screenshot/run):
+
+===== ELECTRONIC VOTING MACHINE =====
+Candidates:
+1. Shahariar Mahmud
+2. Anas Ahamed Sarker
+3. Sameha Binte Chowdhury
+
+Voter 1 - Cast your vote (1-3): 1
+Voter 2 - Cast your vote (1-3): 7
+Invalid Vote - Try Again
+Voter 2 - Cast your vote (1-3): 2
+...
+Voter 10 - Cast your vote (1-3): 3
+
+========== RESULTS ==========
+Shahariar Mahmud : 4
+Anas Ahamed Sarker : 3
+Sameha Binte Chowdhury : 3
+
+WINNER: Shahariar Mahmud

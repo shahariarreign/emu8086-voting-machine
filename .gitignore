@@ -1,0 +1,15 @@
+# EMU8086 build output
+*.exe
+*.com
+*.bin
+*.list
+*.symbol
+*.binary
+*_debug*
+*.~*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
