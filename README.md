@@ -1,5 +1,7 @@
 # Electronic Voting Machine Simulation (EMU8086)
 
+![Language](https://img.shields.io/badge/language-8086%20Assembly-blue) ![Emulator](https://img.shields.io/badge/emulator-EMU8086-green) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
+
 A simple digital election written in **8086 assembly language** for the EMU8086 emulator.
 It shows the candidates, collects one validated vote per voter, tallies the results,
 and announces the winner - or every candidate in a tie.
@@ -22,7 +24,7 @@ Strings - Arrays (parallel arrays) - Loops - Branching - Procedures
 
 ## How to run
 
-1. Install [EMU8086](https://emu8086-microprocessor-emulator.en.softonic.com/) (or any 8086 assembler such as MASM/TASM + DOSBox).
+1. Install the EMU8086 emulator (or use any 8086 assembler such as MASM/TASM with DOSBox).
 2. Open `src/voting_machine.asm` in EMU8086.
 3. Click **Compile**, then **Run**.
 4. Enter a number between `1` and `3` for each voter.
@@ -57,6 +59,7 @@ emu8086-voting-machine/
 |   `-- voting_machine.asm    # full program
 |-- docs/
 |   |-- DESIGN.md             # data layout, procedures, techniques
+|   |-- TEST_CASES.md         # manual test checklist
 |   `-- sample_output.txt
 |-- README.md
 |-- LICENSE
@@ -75,6 +78,12 @@ emu8086-voting-machine/
 
 Full details are in [docs/DESIGN.md](docs/DESIGN.md).
 
+## Testing
+
+There is no automated test runner for EMU8086, so the program is verified by hand.
+See [docs/TEST_CASES.md](docs/TEST_CASES.md) for the checklist (valid votes, invalid input,
+single winner, two-way tie, three-way tie).
+
 ## Customising
 
 - **Voters:** change `NUM_VOTERS`
@@ -83,7 +92,7 @@ Full details are in [docs/DESIGN.md](docs/DESIGN.md).
 
 ## Author
 
-**Md. Shahariar Mahmud** - [GitHub](https://github.com/shariarreign) - [LinkedIn](https://linkedin.com/in/md-shahariar-mahmud)
+**Md. Shahariar Mahmud** - [GitHub](https://github.com/shahariarreign) - [LinkedIn](https://linkedin.com/in/md-shahariar-mahmud)
 
 ## License
 
